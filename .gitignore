@@ -126,3 +126,7 @@ venv.bak/
 
 # PyCharm settings
 .idea/
+
+# Excel data files
+05_junio.xlsx
+*.xlsx
